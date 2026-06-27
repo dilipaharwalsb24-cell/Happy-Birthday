@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Choti 🎂</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader">
+    <div class="loader-lantern">
+      <div class="lantern-body">
+        <div class="lantern-glow"></div>
+        <div class="lantern-flame"></div>
+      </div>
+      <div class="lantern-string"></div>
+    </div>
+    <p class="loader-text">Lighting the lanterns for Choti… ✨</p>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ========== FLOATING HEARTS ========== -->
+  <div id="hearts-container" aria-hidden="true"></div>
+
+  <!-- ========== GLOWING PARTICLES ========== -->
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ========== FIREWORKS CANVAS ========== -->
+  <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section class="section hero-section" id="hero">
+      <div class="lanterns-row" aria-hidden="true">
+        <div class="lantern l1"><div class="lantern-body"><div class="lantern-flame"></div></div><div class="lantern-string"></div></div>
+        <div class="lantern l2"><div class="lantern-body"><div class="lantern-flame"></div></div><div class="lantern-string"></div></div>
+        <div class="lantern l3"><div class="lantern-body"><div class="lantern-flame"></div></div><div class="lantern-string"></div></div>
+        <div class="lantern l4"><div class="lantern-body"><div class="lantern-flame"></div></div><div class="lantern-string"></div></div>
+        <div class="lantern l5"><div class="lantern-body"><div class="lantern-flame"></div></div><div class="lantern-string"></div></div>
+      </div>
+
+      <div class="glass-card hero-card reveal">
+        <p class="eyebrow">✨ A very special day ✨</p>
+        <h1 class="hero-name">Happy Birthday<br/><span class="name-choti">Choti</span></h1>
+        <p class="hero-sub">Rahima, you light up every room you enter.</p>
+        <div class="hero-divider"></div>
+        <p class="hero-date">🎂 Today is YOUR day 🎂</p>
+        <a href="#gift" class="btn-primary scroll-link">Open Your Gift ↓</a>
+      </div>
+    </section>
+
+    <!-- GIFT SECTION -->
+    <section class="section gift-section" id="gift">
+      <div class="gift-wrapper reveal">
+        <p class="section-label">Something Special Awaits</p>
+        <div class="gift-box" id="giftBox" role="button" tabindex="0" aria-label="Click to open gift">
+          <div class="gift-lid" id="giftLid">
+            <div class="gift-lid-ribbon"></div>
+          </div>
+          <div class="gift-base">
+            <div class="gift-ribbon-v"></div>
+            <div class="gift-ribbon-h"></div>
+          </div>
+          <div class="gift-sparkles" id="giftSparkles" aria-hidden="true"></div>
+        </div>
+        <p class="gift-hint" id="giftHint">Tap the gift to unwrap 🎁</p>
+        <div class="gift-message glass-card" id="giftMessage">
+          <p class="gift-emoji">🌸</p>
+          <h3>You are loved beyond measure</h3>
+          <p>May this year bring you all the joy, laughter, and magic you deserve, Choti.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LETTER SECTION -->
+    <section class="section letter-section" id="letter">
+      <div class="letter-envelope reveal" id="letterEnvelope">
+        <div class="envelope-flap" id="envelopeFlap"></div>
+        <div class="envelope-body">
+          <p class="envelope-label">A letter from Bhai 💌</p>
+          <button class="btn-open-letter" id="openLetterBtn">Open Letter</button>
+        </div>
+      </div>
+
+      <div class="glass-card letter-card reveal hidden" id="letterCard">
+        <div class="letter-header">
+          <span class="letter-rose">🌹</span>
+          <h2 class="letter-title">My Dearest Choti</h2>
+          <span class="letter-rose">🌹</span>
+        </div>
+        <div class="letter-body">
+          <p>On this beautiful day, as the world celebrates your birthday, I find myself overflowing with gratitude that you are my sister — my Choti.</p>
+          <p>From the very first day I held you, I knew you were something extraordinary. You have this rare gift of making everyone around you feel seen, heard, and loved. Your laughter is the most beautiful sound I know, and your smile has the power to make even the hardest days feel lighter.</p>
+          <p>I have watched you grow into this incredible, warm, intelligent, and generous soul — and every single day, you make me proud. Not just for your achievements, but for the person you are at your core: kind without conditions, brave without realising it, and full of light that even you don't fully see yet.</p>
+          <p>As you step into this new year of your life, I want you to know — your Bhai will always be in your corner. Through every dream you chase, every obstacle you face, every moment of doubt — I am right there, cheering you on, ready to celebrate every win and hold your hand through every storm.</p>
+          <p>You deserve every beautiful thing this world has to offer, Choti. Today is yours. <em>Shine.</em></p>
+        </div>
+        <div class="letter-footer">
+          <p>With all my love, always &amp; forever,</p>
+          <p class="letter-signature">Your Bhai 💛</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WISHES SECTION -->
+    <section class="section wishes-section" id="wishes">
+      <div class="reveal">
+        <p class="section-label">Birthday Wishes</p>
+        <h2 class="section-title">Here's to You, Rahima</h2>
+      </div>
+      <div class="wishes-grid">
+        <div class="wish-card glass-card reveal">
+          <div class="wish-icon">🌟</div>
+          <h3>Infinite Joy</h3>
+          <p>May every morning greet you with warmth and every evening close with gratitude.</p>
+        </div>
+        <div class="wish-card glass-card reveal">
+          <div class="wish-icon">🦋</div>
+          <h3>Bold Dreams</h3>
+          <p>May you dare to dream wildly and have the courage to pursue every single one.</p>
+        </div>
+        <div class="wish-card glass-card reveal">
+          <div class="wish-icon">💫</div>
+          <h3>Endless Love</h3>
+          <p>May you always be surrounded by people who love you as deeply as you love them.</p>
+        </div>
+        <div class="wish-card glass-card reveal">
+          <div class="wish-icon">🌸</div>
+          <h3>Good Health</h3>
+          <p>May your body and mind stay strong and vibrant through every adventure ahead.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINALE SECTION -->
+    <section class="section finale-section" id="finale">
+      <div class="glass-card finale-card reveal">
+        <div class="cake-container" aria-label="Birthday cake">
+          <div class="cake-tier tier-3"></div>
+          <div class="cake-tier tier-2"></div>
+          <div class="cake-tier tier-1"></div>
+          <div class="candles-row">
+            <div class="candle"><div class="candle-flame"></div></div>
+            <div class="candle"><div class="candle-flame"></div></div>
+            <div class="candle"><div class="candle-flame"></div></div>
+          </div>
+        </div>
+        <h2 class="finale-title">Happy Birthday<br/><span>Rahima 🎂</span></h2>
+        <p class="finale-sub">From your Bhai, with all the love in the world 💛</p>
+        <button class="btn-primary" id="fireworksBtn">Launch Fireworks 🎆</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <p>Made with 💛 by your Bhai &nbsp;|&nbsp; Happy Birthday, Choti ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
